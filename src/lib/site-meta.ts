@@ -13,6 +13,7 @@ export const pages = {
   individual: { ca: "/acompanyament-individual", es: "/es/acompanamiento-individual" },
   xerrades: { ca: "/xerrades", es: "/es/charlas" },
   menstruar: { ca: "/xerrades/menstruar-sense-dolor", es: "/es/charlas/menstruar-sin-dolor" },
+  empreses: { ca: "/xerrades/salut-menstrual-empreses", es: null },
   recursos: { ca: "/recursos-gratuits", es: "/es/recursos-gratuitos" },
   blog: { ca: "/blog", es: null },
   dismenorreaArticle: { ca: "/blog/que-es-la-dismenorrea", es: null },
@@ -61,6 +62,7 @@ export const seo: Record<PageKey, Partial<Record<Lang, Seo>>> = {
     ca: { title: `Xerrada «Menstruar sense dolor» per a famílies | ${BRAND}`, description: "Xerrada per a famílies i dones sobre dolor menstrual, senyals d'alerta i recursos naturals d'autocura i prevenció. Per a AFAs, ajuntaments i entitats." },
     es: { title: `Charla «Menstruar sin dolor» para familias | ${BRAND}`, description: "Charla para familias y mujeres sobre dolor menstrual, señales de alerta y recursos naturales de autocuidado y prevención. Para AFAs, ayuntamientos y entidades." },
   },
+  empreses: { ca: { title: `Salut menstrual a l’entorn laboral | ${BRAND}`, description: "Xerrada per a empreses i treballadores sobre salut menstrual, dismenorrea, síndrome premenstrual i recursos d’autocura. Dues hores, amb horaris adaptables als torns." } },
   recursos: {
     ca: { title: `Recursos gratuïts de salut femenina | ${BRAND}`, description: "Xerrades gratuïtes per començar a cuidar la teva salut femenina ginecològica i habitar la teva matriu." },
     es: { title: `Recursos gratuitos de salud femenina | ${BRAND}`, description: "Charlas gratuitas para empezar a cuidar tu salud femenina ginecológica y habitar tu matriz." },
