@@ -61,7 +61,7 @@ const t = {
     "Crec en la importància de construir entorns laborals que reconeguin la naturalesa cíclica de les dones i que contribueixin a una cultura de cura, escolta i respecte per la seva salut."
   ],
   "portraitAlt": "Retrat de Gavina Freixa Rius",
-  "closing": "Cuidar les treballadores també vol dir tenir en compte la seva salut menstrual.",
+  "closing": "Invertir en salut menstrual és invertir en el benestar de les dones que formen part de l’empresa.",
   "cta": "Sol·licitar pressupost"
 } as const;
 export function EmpresesPage() {
