@@ -89,6 +89,16 @@ export function XerradesHub({ lang }: { lang: Lang }) {
             </div>
             {cardBody(t.talk)}
           </Link>
+          {lang === "ca" && <a href="/xerrades/salut-menstrual-empreses" className="card" data-reveal>
+            <div className="pic"><img src="/web/xerrada-2.jpg" alt="Xerrada en grup" loading="lazy" /></div>
+            <div className="body">
+              <p className="type">Xerrada per a empreses</p>
+              <h3>Com resoldre el dolor menstrual sense fàrmacs, sense plàstics i sense intervencions.<small>Prevenció i tractament natural de la dismenorrea i la síndrome premenstrual.</small></h3>
+              <p>Cuidar les treballadores també vol dir tenir en compte la seva salut menstrual.</p>
+              <ul className="chips"><li>Per a treballadores</li><li>2 hores</li></ul>
+              <span className="go">{t.more}</span>
+            </div>
+          </a>}
           <a href="/taller-mares-i-filles" className="card" data-reveal style={{ ["--reveal-delay" as string]: "120ms" }}>
             <div className="pic">
               <img src="/taller-mares-i-filles/il-lustracio.jpg" alt={t.workshop.alt} loading="lazy" style={{ objectFit: "contain", background: "#f6ecdf" }} />
