@@ -1,6 +1,6 @@
 import { proposalCss } from "./proposal-style";
 import { Down, factIcons, Hills, Sprig } from "./parts";
-const mail = "mailto:gavina.salutciclica@gmail.com";
+const mail = "mailto:gavina.salutciclica@gmail.com?subject=Sol%C2%B7licitud%20de%20pressupost%20per%20a%20l%E2%80%99empresa%20(Com%20resoldre%20el%20dolor%20menstrual)";
 const t = {
   "eyebrow": "Salut menstrual a l'entorn laboral",
   "title": "Com resoldre el dolor menstrual",
@@ -85,7 +85,7 @@ export function EmpresesPage() {
                   {factIcons[f.icon]}
                   <div>
                     <b>{f.label}</b>
-                    <span>{f.label === "Inversió" ? <><a href={mail} style={{textDecoration:"underline", color:"var(--burgundy)", fontWeight:600}}>{f.text}</a><br/><a href="https://mail.google.com/mail/?view=cm&fs=1&to=gavina.salutciclica%40gmail.com" target="_blank" rel="noopener noreferrer" style={{fontSize:".8rem"}}>Obrir amb Gmail</a></> : f.text}</span>
+                    <span>{f.label === "Inversió" ? <><a href={mail} style={{textDecoration:"underline", color:"var(--burgundy)", fontWeight:600}}>{f.text}</a></> : f.text}</span>
                   </div>
                 </li>
               ))}
