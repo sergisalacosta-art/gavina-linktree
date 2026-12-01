@@ -1,10 +1,10 @@
 import { proposalCss } from "./proposal-style";
 import { Down, factIcons, Hills, Sprig } from "./parts";
-const mail = "mailto:gavina.salutciclica@gmail.com?subject=Sol%C2%B7licitud%20de%20pressupost%20-%20Salut%20menstrual%20a%20l%27empresa";
+const mail = "mailto:gavina.salutciclica@gmail.com";
 const t = {
   "eyebrow": "Salut menstrual a l'entorn laboral",
-  "title": "Com resoldre el dolor menstrual sense fàrmacs, sense plàstics i sense intervencions.",
-  "subtitle": "",
+  "title": "Com resoldre el dolor menstrual",
+  "subtitle": "Sense fàrmacs, sense plàstics i sense intervencions.",
   "tagline": "Prevenció i tractament natural de la dismenorrea i la síndrome premenstrual.",
   "facts": [
     {
@@ -75,7 +75,7 @@ export function EmpresesPage() {
             <p className="eyebrow">{t.eyebrow}</p>
             <h1>
               {t.title}
-              
+              <small style={{fontStyle:"normal"}}>{t.subtitle}</small>
             </h1>
             <p className="tagline"><em>{t.tagline}</em></p>
             
@@ -85,7 +85,7 @@ export function EmpresesPage() {
                   {factIcons[f.icon]}
                   <div>
                     <b>{f.label}</b>
-                    <span>{f.label === "Inversió" ? <a href={mail} style={{textDecoration:"underline"}}>{f.text}</a> : f.text}</span>
+                    <span>{f.label === "Inversió" ? <><a href={mail} style={{textDecoration:"underline", color:"var(--burgundy)", fontWeight:600}}>{f.text}</a><br/><a href="https://mail.google.com/mail/?view=cm&fs=1&to=gavina.salutciclica%40gmail.com" target="_blank" rel="noopener noreferrer" style={{fontSize:".8rem"}}>Obrir amb Gmail</a></> : f.text}</span>
                   </div>
                 </li>
               ))}
@@ -124,9 +124,9 @@ export function EmpresesPage() {
               <li key={it} >{it}</li>
             ))}
           </ul>
-          <div className="photos" style={{ marginTop: 28 }}>
-            <img src="/web/xerrada-2.jpg" alt={t.photosAlt[0]} loading="lazy" />
-            <img src="/web/xerrada-1.jpg" alt={t.photosAlt[1]} loading="lazy" />
+          <div className="photos" style={{ marginTop: 28, gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
+            <img src="/web/xerrada-2.jpg" alt={t.photosAlt[0]} loading="lazy" style={{height:"auto", aspectRatio:"4 / 3", objectFit:"cover"}} />
+            <img src="/web/xerrada-1.jpg" alt={t.photosAlt[1]} loading="lazy" style={{height:"auto", aspectRatio:"4 / 3", objectFit:"cover"}} />
           </div>
         </div>
       </section>
