@@ -13,7 +13,7 @@ const content = {
       { icon: "talk", label: "Format", text: "Xerrada en cercle, amb espai per a preguntes, resolució de dubtes i compartició de casos personals si cal." },
       { icon: "place", label: "Per a", text: "AFAs, ajuntaments i altres entitats." },
       { icon: "talk", label: "Durada", text: "1 h 30 min aproximadament." },
-      { icon: "place", label: "Inversió", text: "200 € + 21% d'IVA + desplaçament." },
+      { icon: "place", label: "Inversió", text: "Sol·licitar pressupost" },
     ],
     notice: "El contingut d'aquesta xerrada no és el mateix que el d'un taller d'educació sexual.",
     heroAlt: "Una mare i una filla caminant juntes per un prat florit",
@@ -59,7 +59,7 @@ const content = {
       { icon: "talk", label: "Formato", text: "Charla en círculo, con espacio para preguntas, resolución de dudas y para compartir casos personales si surge la necesidad." },
       { icon: "place", label: "Para", text: "AFAs, ayuntamientos y otras entidades." },
       { icon: "talk", label: "Duración", text: "1 h 30 min aproximadamente." },
-      { icon: "place", label: "Inversión", text: "200 € + 21% de IVA + desplazamiento." },
+      { icon: "place", label: "Inversión", text: "Solicitar presupuesto" },
     ],
     notice: "El contenido de esta charla no es el mismo que el de un taller de educación sexual.",
     heroAlt: "Una madre y una hija caminando juntas por un prado florido",
@@ -119,7 +119,7 @@ export function MenstruarPage({ lang }: { lang: Lang }) {
                   {factIcons[f.icon]}
                   <div>
                     <b>{f.label}</b>
-                    <span>{f.text}</span>
+                    <span>{f.label === "Inversió" || f.label === "Inversión" ? <a href={`mailto:gavina.salutciclica@gmail.com?subject=${encodeURIComponent(lang === "ca" ? "Sol·licitud de pressupost (Menstruar sense dolor)" : "Solicitud de presupuesto (Menstruar sin dolor)")}`} style={{textDecoration:"underline",color:"var(--burgundy)",fontWeight:600}}>{f.text}</a> : f.text}</span>
                   </div>
                 </li>
               ))}
