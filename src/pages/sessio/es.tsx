@@ -223,7 +223,7 @@ export function SessioPage() {
             <div className="section-title">
               <h2>Inversión</h2>
             </div>
-            <p className="price-number">82€</p>
+            <p className="price-number">85€</p>
             <p style={{ marginTop: ".6rem" }}>
               Incluye la sesión online de valoración y orientación personalizada (1h15 aproximadamente).
             </p>
