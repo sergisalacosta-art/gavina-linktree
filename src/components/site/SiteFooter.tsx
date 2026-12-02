@@ -22,9 +22,6 @@ export function SiteFooter() {
               <span className="text-xs uppercase tracking-[0.22em] opacity-80">{t.tagline}</span>
             </span>
           </Link>
-          <p className="mt-6 max-w-xs text-lg italic leading-relaxed opacity-90" style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}>
-            {t.footerQuote}
-          </p>
         </div>
 
         <div>
