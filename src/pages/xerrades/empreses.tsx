@@ -92,7 +92,7 @@ export function EmpresesPage() {
             </ul>
           </div>
           <div className="hero-art">
-            <img src="/web/xerrada-2.jpg" width={1400} height={764} alt={t.heroAlt} />
+            <img src="/web/morrot.jpg" width={1412} height={1056} alt={t.heroAlt} />
           </div>
         </div>
       </section>
