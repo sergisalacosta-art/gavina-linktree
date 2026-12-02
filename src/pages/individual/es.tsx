@@ -12,23 +12,23 @@ const testimonials = [
   },
   {
     text: "Hacía tiempo que tenía problemas menstruales, amenorrea, sangrados intermenstruales y ya me habían visitado diferentes profesionales (endocrina, ginecólogos, médicos e incluso nutricionista, sin mucho éxito). Decidí empezar con Gavina porque quería probar otra mirada, buscar la raíz del problema desde una perspectiva más natural y entendiendo el lenguaje de mi cuerpo. Gavina me enseñó a mirarme como nunca, a ponerme en el centro y escuchar mi cuerpo. A darle el descanso y la pausa que necesitaba para tener energía suficiente para ovular. También gracias a sus conocimientos, de manera paralela, pude obtener más respuestas de los médicos. Me encontraron un cáncer de útero que no me habrían diagnosticado tan a tiempo si ella no me hubiera asesorado. Gavina me ayudó muchísimo a decidir mi tratamiento con toda la información. Ojalá hubiera encontrado una mirada como la de Gavina años atrás.",
-    name: "Lorena",
+    name: "Lorena Ruiz",
   },
   {
     text: "Visualizo a Gavina como una sabia chamana, a la que acudir y en la que confiar. Encontrar mujeres tan potentes como ella, con esta mirada reivindicativa y amorosa, me encanta y me conecta con lo que para mí es importante.",
-    name: "Alba",
+    name: "Alba Carreres",
   },
   {
     text: "El Masaje Ritual Matriz con Gavina fue muy mágico. Desde el primer momento me sentí acompañada. Un acompañamiento dulce, presente, consciente, tanto el día del ritual como en la revisión previa, donde me cuestioné cosas muy necesarias y, sobre todo, me ha permitido conectar con mi matriz.",
-    name: "Raquel",
+    name: "Raquel Nieto",
   },
   {
     text: "Empezamos las sesiones con Gavina porque mi hija Laia, de 13 años, tenía muchos dolores durante la menstruación. A Laia le fueron muy bien las sesiones presenciales porque eran un espacio donde se relajaba y conectaba, y a mí también. Durante todo el proceso nos sentimos muy cómodas y Laia expresó con tranquilidad lo que sentía en un clima de mucha confianza. Aprendió a conocer cómo funciona su ciclo y a ubicar su útero y sus ovarios. Los masajes de matriz, hechos con mucha delicadeza y ternura, también nos hicieron sentir muy a gusto. Hemos hecho un aprendizaje, madre e hija, que nos servirá para siempre. Siguiendo las pautas de Gavina, Laia ha mejorado mucho.",
-    name: "Teresa",
+    name: "Teresa Garriga",
   },
   {
     text: "Gavina me transmite mucha confianza hacia una mirada más conectada con la naturaleza y mi intuición femenina. Siento que gran parte de los mensajes sobre los cambios, el cuerpo y la salud se miran mucho desde el miedo y una visión muy medicalizada. Ancestralmente, las mujeres se acompañaban entre ellas, desde su sabiduría y sus conocimientos. Siento mucha curiosidad por probar el acompañamiento con una mujer sensible y empática como ella. ¡Tener a Gavina es todo un regalo!",
-    name: "Brenda",
+    name: "Brenda Xóchitl",
   },
 ];
 
