@@ -40,11 +40,10 @@ export function SobreMi() {
               <p data-reveal>Mi gran despertar empezó hace trece años, cuando fui madre por primera vez.</p>
               <p data-reveal>La maternidad me llevó a revisar la relación conmigo misma, con mi feminidad, mi sexualidad y mi matriz. Fue el inicio de un camino profundo de búsqueda, transformación y regreso a mi cuerpo que todavía hoy sigo recorriendo.</p>
               <p data-reveal>Con los años he descubierto que la salud femenina no se transforma solo incorporando recursos. Se transforma cuando una mujer recupera la relación con su cuerpo, con su ciclicidad, con la naturaleza y con la sabiduría que habita en su matriz.</p>
-              <blockquote data-reveal className="my-3 rounded-[1.5rem] border-l-4 border-[#c89684] bg-[#faf5ef]/80 px-6 py-5 font-serif text-[#8a4b34]" style={{ fontSize: "clamp(1.2rem, 2.3vw, 1.5rem)", fontStyle: "italic", fontWeight: 600, lineHeight: 1.5 }}>
-                Esta es la mirada que sostiene todo lo que comparto.
-              </blockquote>
-              <p data-reveal>Los recursos que te ofrezco —alimentación regenerativa, plantas, fitoginecología, movimiento pélvico-uterino, conciencia sobre la sexualidad y conexión con la ciclicidad— no son la finalidad del camino. Son puertas de entrada para que puedas ir reconstruyendo, a tu ritmo, una relación más consciente con tu matriz y contigo misma.</p>
-              <p data-reveal>Y es desde este lugar que hoy puedo acompañarte.</p>
+              <p data-reveal>Y para llegar hasta aquí he recorrido todo un camino de formación, aprendizajes y experiencias que hoy decido nombrar con conciencia y reconocimiento, porque también forman parte de cómo acompaño hoy: desde 2013 me he formado en <strong>Crianza Consciente y Educación Emocional, Terapia Gestalt, Sexualidad Alquímica Femenina, Tantra, Ciclicidad Femenina, Ginecología Natural y Ancestral, Cuidados de Matriz, Masaje de matriz, Masaje de órganos (también conocido como sobada maya, de fertilidad, abdominal...), Fitoginecología, Herbolaria, Vapores Pelvovaginales, Huevos Vaginales (Yoni Eggs).</strong></p>
+              <p data-reveal>Y todo esto <strong>no son solo formaciones, sino sobre todo procesos de transformación reales</strong> para mí, gracias a los cuales hoy tengo todos los recursos que tengo para acompañar a las mujeres.</p>
+              <p data-reveal>Cierto es que no me identifico con ninguna formación en concreto, ni con unas más que con otras. Sí que <strong>cada formación ha pasado por un proceso alquímico dentro de mí</strong>, y así, de cada una, <strong>he extraído mi propia manera.</strong></p>
+              <p data-reveal>Y quiero nombrar también que en todo este camino, desde hace unos cuantos años, me sigo acompañando de la medicina de los temazcales y del compromiso como danzante de luna.</p>
             </div>
           </div>
         </section>
