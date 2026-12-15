@@ -40,11 +40,10 @@ export function SobreMi() {
               <p data-reveal>El meu gran despertar va començar fa tretze anys, quan vaig ser mare per primera vegada.</p>
               <p data-reveal>La maternitat em va portar a revisar la relació amb mi mateixa, amb la meva feminitat, la meva sexualitat i la meva matriu. Va ser l&apos;inici d&apos;un camí profund de recerca, transformació i retorn al meu cos que encara avui continuo recorrent.</p>
               <p data-reveal>Amb els anys he descobert que la salut femenina no es transforma només incorporant recursos. Es transforma quan una dona recupera la relació amb el seu cos, amb la seva ciclicitat, amb la natura i amb la saviesa que habita en la seva matriu.</p>
-              <blockquote data-reveal className="my-3 rounded-[1.5rem] border-l-4 border-[#c89684] bg-[#faf5ef]/80 px-6 py-5 font-serif text-[#8a4b34]" style={{ fontSize: "clamp(1.2rem, 2.3vw, 1.5rem)", fontStyle: "italic", fontWeight: 600, lineHeight: 1.5 }}>
-                Aquesta és la mirada que sosté tot el que comparteixo.
-              </blockquote>
-              <p data-reveal>Els recursos que t&apos;ofereixo —alimentació regenerativa, plantes, fitoginecologia, moviment pelvicuterí, consciència sobre la sexualitat i connexió amb la ciclicitat— no són la finalitat del camí. Són portes d&apos;entrada perquè puguis anar reconstruint, al teu ritme, una relació més conscient amb la teva matriu i amb tu mateixa.</p>
-              <p data-reveal>I és des d&apos;aquest lloc que avui puc acompanyar-te.</p>
+              <p data-reveal>I per arribar fins aquí he recorregut tot un camí de formació, aprenentatges i experiències que avui decideixo nombrar amb consciència i reconeixement, perquè formen part també de com acompanyo avui: des del 2013 m&apos;he format en <strong>Criança Conscient i Educació Emocional, Teràpia Gestalt, Sexualitat Alquímica Femenina, Tantra, Ciclicitat Femenina, Ginecologia Natural i Ancestral, Cures de Matriu, Massatge matriu, Massatge d&apos;òrgans (també coneguda com a sobada maia, de fertilitat, abdominal...), Fitoginecologia, Herbolaria, Vapors Pelvicovaginals, Ous Vaginals (Yoni Eggs).</strong></p>
+              <p data-reveal>I tot això <strong>no són només formacions, sinó sobretot processos de transformació reals</strong> per mi gràcies als quals avui tinc tots els recursos que tinc per acompanyar les dones.</p>
+              <p data-reveal>Cert és que no m&apos;identifico amb cap formació en concret, ni amb unes més que amb altres. Sí que <strong>cada formació ha passat un procés alquímic dins meu</strong>, i així, de cada una, <strong>n&apos;he extret la meva manera pròpia.</strong></p>
+              <p data-reveal>I vull nombrar també que en tot aquest camí, des de fa uns quants anys, em continuo acompanyant de la medicina dels temazcals i del compromís com a dansant de lluna.</p>
             </div>
           </div>
         </section>
