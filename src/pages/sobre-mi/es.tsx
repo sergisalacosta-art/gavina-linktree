@@ -20,8 +20,8 @@ export function SobreMi() {
       <div className="relative z-10">
         {/* Història */}
         <section className="mx-auto max-w-6xl px-6 pb-16 pt-12 sm:px-8 md:pb-24 md:pt-16">
-          <div className="grid items-start gap-12 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
-            <div className="md:sticky md:top-28">
+          <div className="grid items-start gap-x-12 gap-y-8 md:grid-cols-[0.85fr_1.15fr] md:gap-x-16 md:gap-y-10">
+            <div className="self-start">
               <div data-reveal className="relative mx-auto w-[78%] max-w-[420px] md:w-full">
                 <div aria-hidden className="absolute -inset-3 bg-[#d8a797]/35 md:-inset-4" style={{ borderRadius: "50% 50% 2.5rem 2.5rem / 37.5% 37.5% 2.5rem 2.5rem" }} />
                 <img
@@ -40,6 +40,8 @@ export function SobreMi() {
               <p data-reveal>Mi gran despertar empezó hace trece años, cuando fui madre por primera vez.</p>
               <p data-reveal>La <strong>maternidad</strong> me llevó a <strong>revisar la relación conmigo misma, con mi feminidad, mi sexualidad y mi matriz.</strong> Fue el inicio de un camino profundo de búsqueda, transformación y regreso a mi cuerpo que todavía hoy sigo recorriendo.</p>
               <p data-reveal>Con los años he descubierto que la <strong>salud femenina</strong> no se transforma solo incorporando recursos. <strong>Se transforma cuando una mujer recupera la relación con su cuerpo, con su ciclicidad, con la naturaleza y con la sabiduría que habita en su matriz.</strong></p>
+            </div>
+            <div className="grid gap-5 md:col-span-2" style={{ fontFamily: georgia, color: "#6b5347", fontSize: "clamp(1.08rem, 1.9vw, 1.25rem)", lineHeight: 1.8 }}>
               <p data-reveal>Y para llegar hasta aquí he recorrido todo un camino de formación, aprendizajes y experiencias que hoy decido nombrar con conciencia y reconocimiento, porque también forman parte de cómo acompaño hoy: desde 2013 me he formado en <strong>Crianza Consciente y Educación Emocional, Terapia Gestalt, Sexualidad Alquímica Femenina, Tantra, Ciclicidad Femenina, Ginecología Natural y Ancestral, Cuidados de Matriz, Masaje de matriz, Masaje de órganos (también conocido como sobada maya, de fertilidad, abdominal...), masaje de articulaciones con rebozos, ritual La Cerrada, Fitoginecología, Herbolaria, Vapores Pelvovaginales, Huevos Vaginales (Yoni Eggs).</strong></p>
               <p data-reveal>Y todo esto <strong>no son solo formaciones, sino sobre todo procesos de transformación reales</strong> para mí, gracias a los cuales hoy tengo todos los recursos que tengo para acompañar a las mujeres.</p>
               <p data-reveal>Cierto es que no me identifico con ninguna formación en concreto, ni con unas más que con otras. Sí que <strong>cada formación ha pasado por un proceso alquímico dentro de mí</strong>, y así, de cada una, <strong>he extraído mi propia manera.</strong></p>
